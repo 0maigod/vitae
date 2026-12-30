@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EASTERISCO — Héctor Omar Ester | Archivo Audiovisual</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23FFFEF4'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' font-family='Impact,sans-serif' font-size='18' fill='%23000'%3EE%3C/text%3E%3C/svg%3E" />
+  <meta name="description" content="Archivo editorial de obras audiovisuales de Héctor Omar Ester (EASTERISCO): edición, postproducción, videoclips, comerciales y documentales." />
+
+  <!-- Editorial typographic triad inspired by reference metrics (condensed display + editorial serif + grotesque UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Fixed Minimalist Editorial Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-rule" aria-hidden="true"></div>
+    <div class="header-inner">
+      <div class="brand-block">
+        <a href="#inicio" class="brand-link roll-trigger" id="brandReset" aria-label="EASTERISCO — Volver al inicio">
+          <span class="brand-title">
+            <span class="roll-wrap">
+              <span class="roll-text">EASTERISCO</span>
+              <span class="roll-text roll-clone" aria-hidden="true">EASTERISCO</span>
+            </span>
+          </span>
+        </a>
+        <span class="brand-subtitle">Héctor Omar Ester · Montaje &amp; Post</span>
+      </div>
+
+      <nav class="filter-nav" aria-label="Filtrar obras por categoría">
+        <ul class="filter-list" id="filterList" role="list">
+          <!-- Populated dynamically from data/obras.json -->
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Continuous Horizontal Gallery (Desktop) / Vertical Editorial Column (Mobile < 768px) -->
+  <main class="stage" id="stage" aria-label="Galería de obras">
+    <div class="gallery-track" id="galleryTrack">
+      <!-- Intro Editorial Opening Panel -->
+      <section class="intro-panel" aria-label="Presentación del archivo">
+        <p class="intro-kicker" data-reveal="lines">Archivo Seleccionado · 2013 — 2026</p>
+        <h1 class="intro-display" data-reveal="lines">
+          <span>MONTAJE,</span>
+          <span>RITMO &amp;</span>
+          <span>POSTPRODUCCIÓN</span>
+        </h1>
+        <p class="intro-lead" data-reveal="lines">
+          Selección editorial de documentales, videoclips, comerciales y piezas de motion design realizadas en Argentina y Latinoamérica.
+        </p>
+        <div class="intro-cue" aria-hidden="true">
+          <span class="cue-line"></span>
+          <span class="cue-label cue-label--desktop">Scroll o arrastrar para recorrer</span>
+          <span class="cue-label cue-label--mobile">Deslizar para explorar el archivo</span>
+        </div>
+      </section>
+
+      <!-- Works injected dynamically from data/obras.json -->
+      <div class="works-rail" id="worksRail" role="list"></div>
+
+      <!-- Editorial Closing Colophon -->
+      <section class="outro-panel" aria-label="Fin del archivo">
+        <span class="outro-index">FIN DEL RECORRIDO</span>
+        <p class="outro-copy" data-reveal="lines">26 piezas curadas y restauradas del archivo original.</p>
+        <button type="button" class="outro-back roll-trigger" id="backToStartBtn">
+          <span class="roll-wrap">
+            <span class="roll-text">VOLVER AL INICIO ↑</span>
+            <span class="roll-text roll-clone" aria-hidden="true">VOLVER AL INICIO ↑</span>
+          </span>
+        </button>
+      </section>
+    </div>
+  </main>
+
+  <!-- Fixed Minimalist Bottom Bar (Dynamic Rolling Counter + Active Work Indicator + Progress Hairline) -->
+  <footer class="site-hud" aria-label="Estado de navegación">
+    <div class="hud-progress" aria-hidden="true">
+      <div class="hud-progress-fill" id="progressFill"></div>
+    </div>
+    <div class="hud-inner">
+      <div class="counter-block" aria-live="polite" aria-atomic="true">
+        <div class="counter-current" id="counterCurrent">
+          <span class="counter-digit is-current">01</span>
+        </div>
+        <span class="counter-sep" aria-hidden="true">/</span>
+        <span class="counter-total" id="counterTotal">26</span>
+      </div>
+
+      <div class="hud-active-meta">
+        <span class="hud-active-category" id="hudActiveCategory">—</span>
+        <span class="hud-active-title" id="hudActiveTitle">EXPLORAR ARCHIVO</span>
+      </div>
+
+      <div class="hud-controls">
+        <button type="button" class="hud-arrow roll-trigger" id="hudPrev" aria-label="Desplazar a la izquierda">
+          <span class="roll-wrap">
+            <span class="roll-text">←</span>
+            <span class="roll-text roll-clone" aria-hidden="true">←</span>
+          </span>
+        </button>
+        <button type="button" class="hud-arrow roll-trigger" id="hudNext" aria-label="Desplazar a la derecha">
+          <span class="roll-wrap">
+            <span class="roll-text">→</span>
+            <span class="roll-text roll-clone" aria-hidden="true">→</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Detail View Overlay -->
+  <div class="detail-overlay" id="detailOverlay" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="detailTitle">
+    <div class="detail-backdrop" id="detailBackdrop"></div>
+    <div class="detail-shell" id="detailShell">
+      <div class="detail-topbar">
+        <button type="button" class="detail-btn roll-trigger" id="detailClose">
+          <span class="roll-wrap">
+            <span class="roll-text">← VOLVER [ESC]</span>
+            <span class="roll-text roll-clone" aria-hidden="true">← VOLVER [ESC]</span>
+          </span>
+        </button>
+
+        <div class="detail-counter" id="detailCounter">01 / 26</div>
+
+        <div class="detail-nav-arrows">
+          <button type="button" class="detail-btn roll-trigger" id="detailPrev" aria-label="Obra anterior">
+            <span class="roll-wrap">
+              <span class="roll-text">← ANTERIOR</span>
+              <span class="roll-text roll-clone" aria-hidden="true">← ANTERIOR</span>
+            </span>
+          </button>
+          <span class="detail-nav-divider" aria-hidden="true">·</span>
+          <button type="button" class="detail-btn roll-trigger" id="detailNext" aria-label="Obra siguiente">
+            <span class="roll-wrap">
+              <span class="roll-text">SIGUIENTE →</span>
+              <span class="roll-text roll-clone" aria-hidden="true">SIGUIENTE →</span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <div class="detail-body">
+        <div class="detail-visual-col">
+          <figure class="detail-stage-figure" id="detailStageFigure">
+            <img id="detailMainImg" src="" alt="" decoding="async" />
+          </figure>
+          <div class="detail-caption-bar">
+            <p class="detail-frame-caption" id="detailFrameCaption"></p>
+            <span class="detail-frame-index" id="detailFrameIndex"></span>
+          </div>
+          <div class="detail-filmstrip" id="detailFilmstrip" aria-label="Fotogramas de la obra"></div>
+        </div>
+
+        <aside class="detail-info-col">
+          <div class="detail-kicker" id="detailKicker"></div>
+          <h2 class="detail-title" id="detailTitle"></h2>
+
+          <dl class="detail-specs" id="detailSpecs">
+            <div class="spec-row">
+              <dt>Año</dt>
+              <dd id="specYear">—</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Categoría</dt>
+              <dd id="specCategory">—</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Formato</dt>
+              <dd id="specDimensions">—</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Archivo</dt>
+              <dd id="specCount">—</dd>
+            </div>
+          </dl>
+
+          <div class="detail-description" id="detailDescription"></div>
+          <div class="detail-videos" id="detailVideos"></div>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

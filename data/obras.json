@@ -1,0 +1,1414 @@
+[
+  {
+    "id": "juan-se-alquila",
+    "titulo": "JUAN SE ALQUILA",
+    "anio": 2026,
+    "categoria": "Ficción / TV",
+    "descripcion": "Miniserie original de Flow protagonizada por Nicolás Furtado y Gimena Accardi. (Argentina, 2026 · 7 episodios). Comedia dramática sobre un actor en apuros económicos que alquila su talento para interpretar personajes a medida en la vida real. Elenco: Nicolás Furtado, Gimena Accardi, Mónica Raiola. Idea original: Susana Cardozo y Pablo Lago. Dirección: Fernando Alcalde. Producción: Frame Studios en coproducción con Flow. Montaje: Héctor Omar Ester.",
+    "ruta_imagen": "assets/obras/juan-se-alquila-cover.webp",
+    "ancho": 1920,
+    "alto": 1080,
+    "crop_focus": "48% 35%",
+    "crop_zoom": 1,
+    "galeria": [
+      {
+        "ruta_imagen": "assets/obras/juan-se-alquila-01.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/juan-se-alquila-02.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/juan-se-alquila-03.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/juan-se-alquila-04.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/juan-se-alquila-05.webp",
+        "ancho": 1920,
+        "alto": 1080
+      }
+    ]
+  },
+  {
+    "id": "sonoro",
+    "titulo": "SONORO",
+    "anio": 2025,
+    "categoria": "Ficción / TV",
+    "descripcion": "Docuserie original de ViX sobre la nueva escena musical contemporánea en México. Sonoro: Los sonidos de una generación (México, 2025 · 8 episodios) sigue el proceso creativo y el día a día de referentes del urbano, pop, rock y R&B alternativo como El Malilla, Bruses, Girl Ultra, Little Jesus, Uzielito Mix, Robot95, Eme Malafe y Belafonte Sensacional. Dirección: Joey Muñoz. Producción: El Estudio (Pablo Cruz, Enrique López Lavigne, Camilo Lara). Montaje: Héctor Omar Ester.",
+    "ruta_imagen": "assets/obras/sonoro-cover.webp",
+    "ancho": 1920,
+    "alto": 1080,
+    "crop_focus": "56% 40%",
+    "crop_zoom": 1,
+    "galeria": [
+      {
+        "ruta_imagen": "assets/obras/sonoro-01.webp",
+        "ancho": 1920,
+        "alto": 1080,
+        "descripcion": "Girl Ultra en vivo — Sonoro: Los sonidos de una generación"
+      },
+      {
+        "ruta_imagen": "assets/obras/sonoro-02.webp",
+        "ancho": 2200,
+        "alto": 1650,
+        "descripcion": "Arte oficial — Sonoro: Los sonidos de una generación (ViX Original)"
+      },
+      {
+        "ruta_imagen": "assets/obras/sonoro-03.webp",
+        "ancho": 1920,
+        "alto": 1080,
+        "descripcion": "El Malilla — Episodio 1: El barrio"
+      },
+      {
+        "ruta_imagen": "assets/obras/sonoro-04.webp",
+        "ancho": 1920,
+        "alto": 1080,
+        "descripcion": "Uzielito Mix en estudio"
+      },
+      {
+        "ruta_imagen": "assets/obras/sonoro-05.webp",
+        "ancho": 1920,
+        "alto": 1080,
+        "descripcion": "Eme Malafe — Episodio 4: El ensayo"
+      },
+      {
+        "ruta_imagen": "assets/obras/sonoro-06.webp",
+        "ancho": 720,
+        "alto": 405,
+        "descripcion": "Belafonte Sensacional y Mare Advertencia — Episodio 5: La colaboración"
+      },
+      {
+        "ruta_imagen": "assets/obras/sonoro-07.webp",
+        "ancho": 720,
+        "alto": 405,
+        "descripcion": "Bruses — Episodio 6: Los fans"
+      },
+      {
+        "ruta_imagen": "assets/obras/sonoro-08.webp",
+        "ancho": 720,
+        "alto": 405,
+        "descripcion": "Little Jesus — Episodio 3: El estudio"
+      },
+      {
+        "ruta_imagen": "assets/obras/sonoro-09.webp",
+        "ancho": 720,
+        "alto": 405,
+        "descripcion": "Robot95 — Episodio 2: La composición"
+      }
+    ]
+  },
+  {
+    "id": "familia-de-divan",
+    "titulo": "FAMILIA DE DIVÁN",
+    "anio": 2023,
+    "categoria": "Ficción / TV",
+    "descripcion": "Serie de comedia dramática original de Flow con Carola Reyna y Boy Olmi. (Argentina, 2023 · 8 episodios). Retrata a una dupla de psicólogos que se separa como pareja tras una crisis familiar pero decide continuar trabajando juntos como co-terapeutas. Elenco: Carola Reyna, Boy Olmi, Inés Efrón, Teo D'Elía y Nora Cárpena. Creada por Ariana Saiegh y Gonzalo Arias. Dirección: Alejandro Ciancio. Producción: Tronito Productora y GM Comunicación en coproducción con Flow. Montaje: Héctor Omar Ester.",
+    "ruta_imagen": "assets/obras/familia-de-divan-cover.webp",
+    "ancho": 1280,
+    "alto": 720,
+    "crop_focus": "68% 38%",
+    "crop_zoom": 1,
+    "galeria": [
+      {
+        "ruta_imagen": "assets/obras/familia-de-divan-01.webp",
+        "ancho": 1280,
+        "alto": 720
+      },
+      {
+        "ruta_imagen": "assets/obras/familia-de-divan-02.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/familia-de-divan-03.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/familia-de-divan-04.webp",
+        "ancho": 1920,
+        "alto": 1080
+      }
+    ]
+  },
+  {
+    "id": "l-pop",
+    "titulo": "L-POP",
+    "anio": 2023,
+    "categoria": "Ficción / TV",
+    "descripcion": "Serie original de Disney+ inspirada en el universo del K-pop en Latinoamérica. (México, 2023 · 6 episodios). Sigue a Andrea, una joven mexicana apasionada por la música y el baile coreano que forma su propio grupo de dance covers para competir por un viaje a Corea del Sur. Elenco: Andrea de Alba, Isan, Alicia Jaziz, Arantza Ruiz, Macarena Oz y Juan Fonsalido. Dirección: Andrés Lizarazo. Producción: BTF Media para Disney+. Montaje / Postproducción: Héctor Omar Ester.",
+    "ruta_imagen": "assets/obras/l-pop-cover.webp",
+    "ancho": 2200,
+    "alto": 1297,
+    "crop_focus": "56% 42%",
+    "crop_zoom": 1,
+    "galeria": [
+      {
+        "ruta_imagen": "assets/obras/l-pop-01.webp",
+        "ancho": 2200,
+        "alto": 1297
+      },
+      {
+        "ruta_imagen": "assets/obras/l-pop-02.webp",
+        "ancho": 2200,
+        "alto": 1223
+      },
+      {
+        "ruta_imagen": "assets/obras/l-pop-03.webp",
+        "ancho": 960,
+        "alto": 588
+      },
+      {
+        "ruta_imagen": "assets/obras/l-pop-04.webp",
+        "ancho": 1920,
+        "alto": 1080
+      }
+    ]
+  },
+  {
+    "id": "una-casa-sin-cortinas",
+    "titulo": "UNA CASA SIN CORTINAS",
+    "anio": 2020,
+    "categoria": "Documental",
+    "descripcion": "Film documental sobre María Estela Martínez de Perón. (Argentina, 2021) Dirección: Julián Troksberg. Guion: Héctor Omar Ester, Julián Troksberg. Elenco: Haydée Padilla, Carlos Ruckauf, Marcia Schvartz, Juan Manuel Abal Medina, Octavio Aceves.Fotografía: Luciano Zito. Edición: Héctor Omar Ester. Sonido, Música: Pablo Trilnik. Producción: Pablo Gerson, Julián Troksberg",
+    "ruta_imagen": "assets/obras/una-casa-sin-cortinas-cover.webp",
+    "ancho": 698,
+    "alto": 698,
+    "crop_focus": "38% 45%",
+    "galeria": [
+      {
+        "ruta_imagen": "assets/obras/una-casa-sin-cortinas-01.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/una-casa-sin-cortinas-02.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/una-casa-sin-cortinas-03.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/una-casa-sin-cortinas-04.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/una-casa-sin-cortinas-05.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/una-casa-sin-cortinas-06.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/una-casa-sin-cortinas-07.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/una-casa-sin-cortinas-08.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/una-casa-sin-cortinas-09.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/una-casa-sin-cortinas-10.webp",
+        "ancho": 1920,
+        "alto": 1080
+      }
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/3YVbODIW3Fk"
+    ]
+  },
+  {
+    "id": "tatoo",
+    "titulo": "TATOO",
+    "anio": 2020,
+    "categoria": "Videoclip",
+    "descripcion": "Video Oficial de \"Tattoo \"de Virginia Da Cunha (feat. El Flaco). Filmado en Black Club, Bs.As, Argentina en Septiembre 2019 Director: Claudio Divella - Director de arte: Federico Mayol - Bailarín y coreógrafo: Ezequiel Suarez Estilismo: Carolina Mergherian - Maquillaje: Paola Dessaner - Pelo: Eddie para Cerini - Producción general: Virginia Da Cunha- Jorge Brunelli",
+    "ruta_imagen": "assets/obras/tatoo-cover.webp",
+    "ancho": 1265,
+    "alto": 1265,
+    "crop_focus": "47% 35%",
+    "galeria": [
+      {
+        "ruta_imagen": "assets/obras/tatoo-01.webp",
+        "ancho": 2200,
+        "alto": 1156
+      },
+      {
+        "ruta_imagen": "assets/obras/tatoo-02.webp",
+        "ancho": 2200,
+        "alto": 1156
+      },
+      {
+        "ruta_imagen": "assets/obras/tatoo-03.webp",
+        "ancho": 2200,
+        "alto": 1154
+      },
+      {
+        "ruta_imagen": "assets/obras/tatoo-04.webp",
+        "ancho": 2200,
+        "alto": 1152
+      },
+      {
+        "ruta_imagen": "assets/obras/tatoo-05.webp",
+        "ancho": 2200,
+        "alto": 1155
+      },
+      {
+        "ruta_imagen": "assets/obras/tatoo-06.webp",
+        "ancho": 2200,
+        "alto": 1158
+      },
+      {
+        "ruta_imagen": "assets/obras/tatoo-07.webp",
+        "ancho": 2200,
+        "alto": 1154
+      },
+      {
+        "ruta_imagen": "assets/obras/tatoo-08.webp",
+        "ancho": 2200,
+        "alto": 1159
+      }
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/COze5cW2fn8"
+    ]
+  },
+  {
+    "id": "grisel",
+    "titulo": "GRISEL",
+    "anio": 2018,
+    "categoria": "Ficción / TV",
+    "descripcion": "Grisel is a project for a new television series. This is a trailer about the treatment that would be given.",
+    "ruta_imagen": "assets/obras/grisel-cover.webp",
+    "ancho": 911,
+    "alto": 911,
+    "crop_focus": "42% 30%",
+    "galeria": [
+      {
+        "ruta_imagen": "assets/obras/grisel-01.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/grisel-02.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/grisel-03.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/grisel-04.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/grisel-05.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/grisel-06.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/grisel-07.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/grisel-08.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/grisel-09.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/grisel-10.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/grisel-11.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/grisel-12.webp",
+        "ancho": 1920,
+        "alto": 1080
+      }
+    ],
+    "videos": [
+      "https://www-ccv.adobe.io/v1/player/ccv/UfGTUkHBDrW/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View"
+    ]
+  },
+  {
+    "id": "inoa",
+    "titulo": "INOA",
+    "anio": 2018,
+    "categoria": "Comercial",
+    "descripcion": "Tv Commercial for Latam. TV Commercial done for L'oréal Argentina with the actress Julieta Cardinali.",
+    "ruta_imagen": "assets/obras/inoa-cover.webp",
+    "ancho": 918,
+    "alto": 918,
+    "crop_focus": "52% 38%",
+    "galeria": [
+      {
+        "ruta_imagen": "assets/obras/inoa-01.webp",
+        "ancho": 1920,
+        "alto": 1090
+      },
+      {
+        "ruta_imagen": "assets/obras/inoa-02.webp",
+        "ancho": 1777,
+        "alto": 998
+      },
+      {
+        "ruta_imagen": "assets/obras/inoa-03.webp",
+        "ancho": 1920,
+        "alto": 1090
+      },
+      {
+        "ruta_imagen": "assets/obras/inoa-04.webp",
+        "ancho": 1920,
+        "alto": 1090
+      },
+      {
+        "ruta_imagen": "assets/obras/inoa-05.webp",
+        "ancho": 1920,
+        "alto": 1090
+      }
+    ],
+    "videos": [
+      "https://www-ccv.adobe.io/v1/player/ccv/S_7K3kjrZW7/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View"
+    ]
+  },
+  {
+    "id": "palmolive-optims",
+    "titulo": "PALMOLIVE OPTIMS",
+    "anio": 2017,
+    "categoria": "Comercial",
+    "descripcion": "TV Commercial. This was a commercial done for VATO - Digital content & Films",
+    "ruta_imagen": "assets/obras/palmolive-optims-cover.webp",
+    "ancho": 910,
+    "alto": 910,
+    "crop_focus": "86% 30%",
+    "galeria": [
+      {
+        "ruta_imagen": "assets/obras/palmolive-optims-01.webp",
+        "ancho": 1796,
+        "alto": 1010
+      },
+      {
+        "ruta_imagen": "assets/obras/palmolive-optims-02.webp",
+        "ancho": 1795,
+        "alto": 1012
+      },
+      {
+        "ruta_imagen": "assets/obras/palmolive-optims-03.webp",
+        "ancho": 1798,
+        "alto": 1010
+      },
+      {
+        "ruta_imagen": "assets/obras/palmolive-optims-04.webp",
+        "ancho": 1796,
+        "alto": 1012
+      },
+      {
+        "ruta_imagen": "assets/obras/palmolive-optims-05.webp",
+        "ancho": 1797,
+        "alto": 1014
+      },
+      {
+        "ruta_imagen": "assets/obras/palmolive-optims-06.webp",
+        "ancho": 1797,
+        "alto": 1011
+      },
+      {
+        "ruta_imagen": "assets/obras/palmolive-optims-07.webp",
+        "ancho": 1795,
+        "alto": 1011
+      }
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/r-kAmulEZ9c"
+    ]
+  },
+  {
+    "id": "a-bailar",
+    "titulo": "A BAILAR",
+    "anio": 2018,
+    "categoria": "Videoclip",
+    "descripcion": "Videoclip oficial de Karol Sevilla (Ft. Dany Martins). Filmado en Bs.As, Argentina en Enero 2018 Director: Dany Kvitko - Director de fotografía: Martín Lobo - Asistente de dirección: Carina Schwindt Dirección de arte: Marcelo Suarez - Coordinadora de producción: Gabriela Diaz - Autores del tema: Martin Fernandez y Leonardo Centeno - Producción ejecutiva: Sebastián Canziani",
+    "ruta_imagen": "assets/obras/a-bailar-cover.webp",
+    "ancho": 2160,
+    "alto": 2160,
+    "crop_focus": "78% 40%",
+    "galeria": [
+      {
+        "ruta_imagen": "assets/obras/a-bailar-01.webp",
+        "ancho": 2200,
+        "alto": 1238
+      },
+      {
+        "ruta_imagen": "assets/obras/a-bailar-02.webp",
+        "ancho": 2200,
+        "alto": 1238
+      },
+      {
+        "ruta_imagen": "assets/obras/a-bailar-03.webp",
+        "ancho": 2200,
+        "alto": 1238
+      },
+      {
+        "ruta_imagen": "assets/obras/a-bailar-04.webp",
+        "ancho": 2200,
+        "alto": 1238
+      },
+      {
+        "ruta_imagen": "assets/obras/a-bailar-05.webp",
+        "ancho": 2200,
+        "alto": 1238
+      },
+      {
+        "ruta_imagen": "assets/obras/a-bailar-06.webp",
+        "ancho": 2200,
+        "alto": 1238
+      },
+      {
+        "ruta_imagen": "assets/obras/a-bailar-07.webp",
+        "ancho": 2200,
+        "alto": 1238
+      }
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/RYYpKTOceWs"
+    ]
+  },
+  {
+    "id": "inestatica",
+    "titulo": "INESTATICA",
+    "anio": 2017,
+    "categoria": "Exhibición / Arte",
+    "descripcion": "Photo/Video exhibition. The subtle boundary between the still and moving image. These images were part of a photographic sample made by Claudio Divella as a reflection on the course of his work that went from fashion photography to the direction of video clips.",
+    "ruta_imagen": "assets/obras/inestatica-cover.webp",
+    "ancho": 611,
+    "alto": 611,
+    "crop_focus": "62% 45%",
+    "galeria": [],
+    "videos": [
+      "https://www-ccv.adobe.io/v1/player/ccv/4MdKc3Iqzxf/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+      "https://www-ccv.adobe.io/v1/player/ccv/IqQH6S5M4sJ/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+      "https://www-ccv.adobe.io/v1/player/ccv/CzFJhFU-H3s/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+      "https://www-ccv.adobe.io/v1/player/ccv/Re3BBjg4vSe/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+      "https://www-ccv.adobe.io/v1/player/ccv/5g6Y6Wvcrg4/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+      "https://www-ccv.adobe.io/v1/player/ccv/MXcKCBRJeEf/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+      "https://www-ccv.adobe.io/v1/player/ccv/Esbuu3uXjdq/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+      "https://www-ccv.adobe.io/v1/player/ccv/3gtxqVPvcLy/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View"
+    ]
+  },
+  {
+    "id": "reel-2016",
+    "titulo": "REEL 2016",
+    "anio": 2017,
+    "categoria": "Reel",
+    "descripcion": "Reel of my work on commercials and videoclips. REEL OF WORKS. The images of the reel are of works in commercials and video clips, edited and postproduced by me.",
+    "ruta_imagen": "assets/obras/reel-2016-cover.webp",
+    "ancho": 717,
+    "alto": 717,
+    "crop_focus": "62% 45%",
+    "galeria": [
+      {
+        "ruta_imagen": "assets/obras/reel-2016-01.webp",
+        "ancho": 1277,
+        "alto": 720
+      },
+      {
+        "ruta_imagen": "assets/obras/reel-2016-02.webp",
+        "ancho": 1276,
+        "alto": 717
+      },
+      {
+        "ruta_imagen": "assets/obras/reel-2016-03.webp",
+        "ancho": 1276,
+        "alto": 718
+      },
+      {
+        "ruta_imagen": "assets/obras/reel-2016-04.webp",
+        "ancho": 1276,
+        "alto": 719
+      },
+      {
+        "ruta_imagen": "assets/obras/reel-2016-05.webp",
+        "ancho": 1279,
+        "alto": 718
+      },
+      {
+        "ruta_imagen": "assets/obras/reel-2016-06.webp",
+        "ancho": 1276,
+        "alto": 719
+      },
+      {
+        "ruta_imagen": "assets/obras/reel-2016-07.webp",
+        "ancho": 1276,
+        "alto": 717
+      },
+      {
+        "ruta_imagen": "assets/obras/reel-2016-08.webp",
+        "ancho": 1276,
+        "alto": 718
+      },
+      {
+        "ruta_imagen": "assets/obras/reel-2016-09.webp",
+        "ancho": 1277,
+        "alto": 719
+      },
+      {
+        "ruta_imagen": "assets/obras/reel-2016-10.webp",
+        "ancho": 1267,
+        "alto": 678
+      },
+      {
+        "ruta_imagen": "assets/obras/reel-2016-11.webp",
+        "ancho": 1274,
+        "alto": 717
+      }
+    ],
+    "videos": [
+      "https://www-ccv.adobe.io/v1/player/ccv/GZtFK6VIHQ3/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View"
+    ]
+  },
+  {
+    "id": "ese-camino",
+    "titulo": "ESE CAMINO",
+    "anio": 2015,
+    "categoria": "Videoclip",
+    "descripcion": "Videoclip de la cantante Julieta Venegas, primer single de su álbum Algo Sucede.",
+    "ruta_imagen": "assets/obras/ese-camino-cover.webp",
+    "ancho": 1076,
+    "alto": 1076,
+    "crop_focus": "88% 45%",
+    "galeria": [
+      {
+        "ruta_imagen": "assets/obras/ese-camino-01.webp",
+        "ancho": 1916,
+        "alto": 1075
+      },
+      {
+        "ruta_imagen": "assets/obras/ese-camino-02.webp",
+        "ancho": 1918,
+        "alto": 1075
+      },
+      {
+        "ruta_imagen": "assets/obras/ese-camino-03.webp",
+        "ancho": 1916,
+        "alto": 1075
+      },
+      {
+        "ruta_imagen": "assets/obras/ese-camino-04.webp",
+        "ancho": 1914,
+        "alto": 1075
+      },
+      {
+        "ruta_imagen": "assets/obras/ese-camino-05.webp",
+        "ancho": 1917,
+        "alto": 1075
+      },
+      {
+        "ruta_imagen": "assets/obras/ese-camino-06.webp",
+        "ancho": 1916,
+        "alto": 1075
+      }
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/jKvmNUfmFfI"
+    ]
+  },
+  {
+    "id": "el-camino-del-perro",
+    "titulo": "EL CAMINO DEL PERRO",
+    "anio": 2017,
+    "categoria": "Documental",
+    "descripcion": "Documental about the painter Carlos Masoch, also known as Douglas Vinci. Directed by Pablo Doudchitzki. This film was released in October 2016",
+    "ruta_imagen": "assets/obras/el-camino-del-perro-cover.webp",
+    "ancho": 1375,
+    "alto": 1375,
+    "crop_focus": "84% 40%",
+    "galeria": [
+      {
+        "ruta_imagen": "assets/obras/el-camino-del-perro-01.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/el-camino-del-perro-02.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/el-camino-del-perro-03.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/el-camino-del-perro-04.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/el-camino-del-perro-05.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/el-camino-del-perro-06.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/el-camino-del-perro-07.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/el-camino-del-perro-08.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/el-camino-del-perro-09.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/el-camino-del-perro-10.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/el-camino-del-perro-11.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/el-camino-del-perro-12.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/el-camino-del-perro-13.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/el-camino-del-perro-14.webp",
+        "ancho": 1920,
+        "alto": 1080
+      }
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/G-_z1wZ2Jew"
+    ]
+  },
+  {
+    "id": "corazon-valiente",
+    "titulo": "CORAZON VALIENTE",
+    "anio": 2016,
+    "categoria": "Videoclip",
+    "descripcion": "Videoclip from a track of the movie \"Gilda, no me arrepiento de este amor\". Music video by Natalia Oreiro performing Corazón Valiente. (C) 2016 feat. Rubén Rada. Filmado en museo Ferroviario Scalabrini Ortiz , Bs.As, Argentina en Diciembre de 2016 Director: Claudio Divella - Producción: Divellacine",
+    "ruta_imagen": "assets/obras/corazon-valiente-cover.webp",
+    "ancho": 1080,
+    "alto": 1080,
+    "crop_focus": "30% 40%",
+    "galeria": [
+      {
+        "ruta_imagen": "assets/obras/corazon-valiente-01.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/corazon-valiente-02.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/corazon-valiente-03.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/corazon-valiente-04.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/corazon-valiente-05.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/corazon-valiente-06.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/corazon-valiente-07.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/corazon-valiente-08.webp",
+        "ancho": 1920,
+        "alto": 1080
+      }
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/LEnyK5W_qn4"
+    ]
+  },
+  {
+    "id": "wake-up",
+    "titulo": "WAKE UP!",
+    "anio": 2013,
+    "categoria": "Ficción / TV",
+    "descripcion": "WITH NO MAKE UP. Ficción musical. Mini serie para Coca-Cola TV y E! Entertainment. 13 capitulos de 25 min en formato HD. Año 2013.",
+    "ruta_imagen": "assets/obras/wake-up-cover.webp",
+    "ancho": 2160,
+    "alto": 2160,
+    "crop_focus": "36% 35%",
+    "galeria": [
+      {
+        "ruta_imagen": "assets/obras/wake-up-01.webp",
+        "ancho": 2200,
+        "alto": 1238
+      },
+      {
+        "ruta_imagen": "assets/obras/wake-up-02.webp",
+        "ancho": 2200,
+        "alto": 1238
+      },
+      {
+        "ruta_imagen": "assets/obras/wake-up-03.webp",
+        "ancho": 2200,
+        "alto": 1238
+      },
+      {
+        "ruta_imagen": "assets/obras/wake-up-04.webp",
+        "ancho": 2200,
+        "alto": 1238
+      },
+      {
+        "ruta_imagen": "assets/obras/wake-up-05.webp",
+        "ancho": 2200,
+        "alto": 1238
+      },
+      {
+        "ruta_imagen": "assets/obras/wake-up-06.webp",
+        "ancho": 2200,
+        "alto": 1238
+      },
+      {
+        "ruta_imagen": "assets/obras/wake-up-07.webp",
+        "ancho": 2200,
+        "alto": 1238
+      },
+      {
+        "ruta_imagen": "assets/obras/wake-up-08.webp",
+        "ancho": 2200,
+        "alto": 1238
+      },
+      {
+        "ruta_imagen": "assets/obras/wake-up-09.webp",
+        "ancho": 2200,
+        "alto": 1238
+      }
+    ]
+  },
+  {
+    "id": "grimoldi",
+    "titulo": "GRIMOLDI",
+    "anio": 2015,
+    "categoria": "Comercial",
+    "descripcion": "Commercial film for a shoes company from Argentina.",
+    "ruta_imagen": "assets/obras/grimoldi-cover.webp",
+    "ancho": 1080,
+    "alto": 1080,
+    "crop_focus": "54% 50%",
+    "galeria": [
+      {
+        "ruta_imagen": "assets/obras/grimoldi-01.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/grimoldi-02.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/grimoldi-03.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/grimoldi-04.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/grimoldi-05.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/grimoldi-06.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/grimoldi-07.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/grimoldi-08.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/grimoldi-09.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/grimoldi-10.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/grimoldi-11.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/grimoldi-12.webp",
+        "ancho": 1920,
+        "alto": 1080
+      }
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/7SdOlUCirh0"
+    ]
+  },
+  {
+    "id": "nivea",
+    "titulo": "NIVEA",
+    "anio": 2016,
+    "categoria": "Comercial",
+    "descripcion": "Two video commercial for the cream brand.",
+    "ruta_imagen": "assets/obras/nivea-cover.webp",
+    "ancho": 991,
+    "alto": 991,
+    "crop_focus": "76% 35%",
+    "galeria": [
+      {
+        "ruta_imagen": "assets/obras/nivea-01.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/nivea-02.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/nivea-03.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/nivea-04.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/nivea-05.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/nivea-06.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/nivea-07.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/nivea-08.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/nivea-09.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/nivea-10.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/nivea-11.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/nivea-12.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/nivea-13.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/nivea-14.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/nivea-15.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/nivea-16.webp",
+        "ancho": 1920,
+        "alto": 1080
+      }
+    ]
+  },
+  {
+    "id": "la-vida-es-un-vals",
+    "titulo": "LA VIDA ES UN VALS",
+    "anio": 2015,
+    "categoria": "Videoclip",
+    "descripcion": "videoclip del cantante Diego Torres, segundo single de su álbum Buena Vida",
+    "ruta_imagen": "assets/obras/la-vida-es-un-vals-cover.webp",
+    "ancho": 845,
+    "alto": 845,
+    "crop_focus": "60% 42%",
+    "crop_zoom": 1.24,
+    "galeria": [
+      {
+        "ruta_imagen": "assets/obras/la-vida-es-un-vals-01.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/la-vida-es-un-vals-02.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/la-vida-es-un-vals-03.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/la-vida-es-un-vals-04.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/la-vida-es-un-vals-05.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/la-vida-es-un-vals-06.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/la-vida-es-un-vals-07.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/la-vida-es-un-vals-08.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/la-vida-es-un-vals-09.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/la-vida-es-un-vals-10.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/la-vida-es-un-vals-11.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/la-vida-es-un-vals-12.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/la-vida-es-un-vals-13.webp",
+        "ancho": 1920,
+        "alto": 1080
+      },
+      {
+        "ruta_imagen": "assets/obras/la-vida-es-un-vals-14.webp",
+        "ancho": 1920,
+        "alto": 1080
+      }
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/l2FiJLFI47M"
+    ]
+  },
+  {
+    "id": "revista-susana",
+    "titulo": "REVISTA SUSANA",
+    "anio": 2013,
+    "categoria": "Comercial",
+    "descripcion": "Commercial for the magazine Susana",
+    "ruta_imagen": "assets/obras/revista-susana-cover.webp",
+    "ancho": 399,
+    "alto": 399,
+    "crop_focus": "22% 50%",
+    "crop_zoom": 1.33,
+    "galeria": [
+      {
+        "ruta_imagen": "assets/obras/revista-susana-01.webp",
+        "ancho": 788,
+        "alto": 576
+      },
+      {
+        "ruta_imagen": "assets/obras/revista-susana-02.webp",
+        "ancho": 788,
+        "alto": 576
+      },
+      {
+        "ruta_imagen": "assets/obras/revista-susana-03.webp",
+        "ancho": 788,
+        "alto": 576
+      },
+      {
+        "ruta_imagen": "assets/obras/revista-susana-04.webp",
+        "ancho": 788,
+        "alto": 576
+      }
+    ],
+    "videos": [
+      "https://player.vimeo.com/video/205809943"
+    ]
+  },
+  {
+    "id": "paka-paka",
+    "titulo": "PAKA PAKA",
+    "anio": 2014,
+    "categoria": "Motion Graphics",
+    "descripcion": "Motion graphics for the tv channel Paka Paka from Argentina, during the Football World Cup in Brazil.",
+    "ruta_imagen": "assets/obras/paka-paka-cover.webp",
+    "ancho": 1088,
+    "alto": 1088,
+    "crop_focus": "55% 48%",
+    "galeria": [
+      {
+        "ruta_imagen": "assets/obras/paka-paka-01.webp",
+        "ancho": 1920,
+        "alto": 1088
+      },
+      {
+        "ruta_imagen": "assets/obras/paka-paka-02.webp",
+        "ancho": 1920,
+        "alto": 1088
+      },
+      {
+        "ruta_imagen": "assets/obras/paka-paka-03.webp",
+        "ancho": 1920,
+        "alto": 1088
+      }
+    ],
+    "videos": [
+      "https://player.vimeo.com/video/205784907"
+    ]
+  },
+  {
+    "id": "emwest",
+    "titulo": "EMWEST",
+    "anio": 2017,
+    "categoria": "Motion Graphics",
+    "descripcion": "Customization of a template from Envato. Customization of a template from Envato. https://videohive.net/item/digital-agency-promotion-flat-design-concepts/14217949?s_rank=3",
+    "ruta_imagen": "assets/obras/emwest-cover.webp",
+    "ancho": 935,
+    "alto": 935,
+    "crop_focus": "50% 50%",
+    "galeria": [],
+    "videos": [
+      "https://www-ccv.adobe.io/v1/player/ccv/-C7qIrGzqCv/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View"
+    ]
+  },
+  {
+    "id": "tracking-jobs",
+    "titulo": "TRACKING JOBS",
+    "anio": 2017,
+    "categoria": "VFX / Postproducción",
+    "descripcion": "Tracking and replacement. Tracking and logo replacing starting from a low res footage. Tracking and sweat removal (from the forehead)",
+    "ruta_imagen": "assets/obras/tracking-jobs-cover.webp",
+    "ancho": 1080,
+    "alto": 1080,
+    "crop_focus": "75% 45%",
+    "galeria": [],
+    "videos": [
+      "https://www-ccv.adobe.io/v1/player/ccv/L2heIcjf9hu/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+      "https://www-ccv.adobe.io/v1/player/ccv/9bED2tUr-tn/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+      "https://www-ccv.adobe.io/v1/player/ccv/8VXs_dKovCd/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View"
+    ]
+  },
+  {
+    "id": "classlife-backstage",
+    "titulo": "CLASSLIFE _ backstage",
+    "anio": 2017,
+    "categoria": "Fashion / Backstage",
+    "descripcion": "Video editing of an Photo shoot. Photo shoot video editing.",
+    "ruta_imagen": "assets/obras/classlife-backstage-cover.webp",
+    "ancho": 1920,
+    "alto": 1080,
+    "crop_focus": "50% 50%",
+    "fit": "contain",
+    "bg_color": "#000000",
+    "galeria": [
+      {
+        "ruta_imagen": "assets/obras/classlife-backstage-01.webp",
+        "ancho": 1277,
+        "alto": 720
+      },
+      {
+        "ruta_imagen": "assets/obras/classlife-backstage-02.webp",
+        "ancho": 1279,
+        "alto": 719
+      },
+      {
+        "ruta_imagen": "assets/obras/classlife-backstage-03.webp",
+        "ancho": 1279,
+        "alto": 718
+      },
+      {
+        "ruta_imagen": "assets/obras/classlife-backstage-04.webp",
+        "ancho": 1277,
+        "alto": 718
+      },
+      {
+        "ruta_imagen": "assets/obras/classlife-backstage-05.webp",
+        "ancho": 1277,
+        "alto": 720
+      },
+      {
+        "ruta_imagen": "assets/obras/classlife-backstage-06.webp",
+        "ancho": 1277,
+        "alto": 718
+      },
+      {
+        "ruta_imagen": "assets/obras/classlife-backstage-07.webp",
+        "ancho": 1278,
+        "alto": 719
+      },
+      {
+        "ruta_imagen": "assets/obras/classlife-backstage-08.webp",
+        "ancho": 1277,
+        "alto": 719
+      }
+    ],
+    "videos": [
+      "https://www-ccv.adobe.io/v1/player/ccv/8j3ZSXkvDYC/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View"
+    ]
+  },
+  {
+    "id": "hair-beauty",
+    "titulo": "HAIR BEAUTY",
+    "anio": 2017,
+    "categoria": "Comercial",
+    "descripcion": "Brief summary of the work done with Divellacine. Includes: Commercial for Peruvian TV with actress Karen Schwarz. | Commercial for Argentinian Tv, with the model Pampita. | TV Commercial for Argentina with the actrees Natalia Oreiro. | Commercial for Venezuelan television, with the Miss Venezuela Ly Jonaitis. | Commercial for Argentinian Tv, with the actrees Natalia Oreiro. | Commercial for Peruvian TV.",
+    "ruta_imagen": "assets/obras/hair-beauty-cover.webp",
+    "ancho": 977,
+    "alto": 977,
+    "crop_focus": "52% 30%",
+    "galeria": [
+      {
+        "ruta_imagen": "assets/obras/hair-beauty-01.webp",
+        "ancho": 1920,
+        "alto": 1077,
+        "descripcion": "Commercial for Peruvian TV with actress Karen Schwarz."
+      },
+      {
+        "ruta_imagen": "assets/obras/hair-beauty-02.webp",
+        "ancho": 1919,
+        "alto": 1077,
+        "descripcion": "Commercial for Peruvian TV with actress Karen Schwarz."
+      },
+      {
+        "ruta_imagen": "assets/obras/hair-beauty-03.webp",
+        "ancho": 1919,
+        "alto": 1076,
+        "descripcion": "Commercial for Peruvian TV with actress Karen Schwarz."
+      },
+      {
+        "ruta_imagen": "assets/obras/hair-beauty-04.webp",
+        "ancho": 1919,
+        "alto": 1076,
+        "descripcion": "Commercial for Argentinian Tv, with the model Pampita."
+      },
+      {
+        "ruta_imagen": "assets/obras/hair-beauty-05.webp",
+        "ancho": 1919,
+        "alto": 1076,
+        "descripcion": "Commercial for Argentinian Tv, with the model Pampita."
+      },
+      {
+        "ruta_imagen": "assets/obras/hair-beauty-06.webp",
+        "ancho": 1920,
+        "alto": 1078,
+        "descripcion": "Commercial for Argentinian Tv, with the model Pampita."
+      },
+      {
+        "ruta_imagen": "assets/obras/hair-beauty-07.webp",
+        "ancho": 1633,
+        "alto": 899,
+        "descripcion": "TV Commercial for Argentina with the actrees Natalia Oreiro."
+      },
+      {
+        "ruta_imagen": "assets/obras/hair-beauty-08.webp",
+        "ancho": 1630,
+        "alto": 896,
+        "descripcion": "TV Commercial for Argentina with the actrees Natalia Oreiro."
+      },
+      {
+        "ruta_imagen": "assets/obras/hair-beauty-09.webp",
+        "ancho": 1631,
+        "alto": 898,
+        "descripcion": "TV Commercial for Argentina with the actrees Natalia Oreiro."
+      },
+      {
+        "ruta_imagen": "assets/obras/hair-beauty-10.webp",
+        "ancho": 1774,
+        "alto": 927,
+        "descripcion": "Commercial for Venezuelan television, with the Miss Venezuela Ly Jonaitis."
+      },
+      {
+        "ruta_imagen": "assets/obras/hair-beauty-11.webp",
+        "ancho": 1776,
+        "alto": 931,
+        "descripcion": "Commercial for Venezuelan television, with the Miss Venezuela Ly Jonaitis."
+      },
+      {
+        "ruta_imagen": "assets/obras/hair-beauty-12.webp",
+        "ancho": 1776,
+        "alto": 930,
+        "descripcion": "Commercial for Venezuelan television, with the Miss Venezuela Ly Jonaitis."
+      },
+      {
+        "ruta_imagen": "assets/obras/hair-beauty-13.webp",
+        "ancho": 1588,
+        "alto": 1134,
+        "descripcion": "Commercial for Argentinian Tv, with the actrees Natalia Oreiro."
+      },
+      {
+        "ruta_imagen": "assets/obras/hair-beauty-14.webp",
+        "ancho": 1547,
+        "alto": 1137,
+        "descripcion": "Commercial for Argentinian Tv, with the actrees Natalia Oreiro."
+      },
+      {
+        "ruta_imagen": "assets/obras/hair-beauty-15.webp",
+        "ancho": 1576,
+        "alto": 1148,
+        "descripcion": "Commercial for Argentinian Tv, with the actrees Natalia Oreiro."
+      },
+      {
+        "ruta_imagen": "assets/obras/hair-beauty-16.webp",
+        "ancho": 1913,
+        "alto": 977,
+        "descripcion": "Commercial for Peruvian TV."
+      },
+      {
+        "ruta_imagen": "assets/obras/hair-beauty-17.webp",
+        "ancho": 1917,
+        "alto": 978,
+        "descripcion": "Commercial for Peruvian TV."
+      },
+      {
+        "ruta_imagen": "assets/obras/hair-beauty-18.webp",
+        "ancho": 1916,
+        "alto": 977,
+        "descripcion": "Commercial for Peruvian TV."
+      }
+    ],
+    "videos": [
+      "https://www.youtube.com/embed/6u5GgP6LpKA",
+      "https://www.youtube.com/embed/GvamElRDgRo",
+      "https://www.youtube.com/embed/oHH0PvhUTIs",
+      "https://www.youtube.com/embed/h47XClcXeRE",
+      "https://www.youtube.com/embed/4ddJa7-RRaE"
+    ]
+  },
+  {
+    "id": "rotoscoping",
+    "titulo": "ROTOSCOPING",
+    "anio": 2017,
+    "categoria": "VFX / Postproducción",
+    "descripcion": "Work done for the mobile company Claro with the presence of the best football player Kun Aguero (fan of Independiente de Avellaneda). ROTOSCOPING JOBS",
+    "ruta_imagen": "assets/obras/rotoscoping-cover.webp",
+    "ancho": 626,
+    "alto": 626,
+    "crop_focus": "25% 45%",
+    "galeria": [],
+    "videos": [
+      "https://www-ccv.adobe.io/v1/player/ccv/VHnUzMNDFAa/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View"
+    ]
+  }
+]
